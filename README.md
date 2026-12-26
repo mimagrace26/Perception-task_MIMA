@@ -1,2 +1,10 @@
-# Perception-task_MIMA
-This repository contains a README file that contains instructions on running the script and the codefiles for the YOLO task as well as the collision of the two characters task
+# ARK Perception Selection Task (2026–2027)
+
+Submission for Aerial Robotics Kharagpur (ARK) — Perception Subsystem.
+
+
+## Repository Structure
+- `report/` — Full report: [Link to PDF / Overleaf]
+- `meterreader.py/` — Hybrid pipeline code which solves the screen bumping
+- `finalfile.py/` — Code for trajectories and estimated frame of collision for both the characters
+- 'keypoints.py/' -Code for feature matching between 2 frames
