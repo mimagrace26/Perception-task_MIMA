@@ -18,4 +18,4 @@ Submission for Aerial Robotics Kharagpur (ARK) — Perception Subsystem.
 - `traj_both.png` — Picture showing trajectory of both the characters on the plot
 - `traj_naruto.png` — Picture showing trajectory of Naruto on the plot
 - `traj_sasuke.png` — Picture showing trajectory of Sasuke on the plot
-- `overleaf report.pdf` - The whole report of all the tasks
+- `report_task.pdf` - The whole report of all the tasks
