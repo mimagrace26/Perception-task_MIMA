@@ -10,16 +10,20 @@ def getframe(number):
 img1=getframe(180)
 img2=getframe(200)
 cap.release()
+#converts the images to grayscale
 gray1=cv2.cvtColor(img1,cv2.COLOR_BGR2GRAY)
 gray2=cv2.cvtColor(img2,cv2.COLOR_BGR2GRAY)
 sift=cv2.SIFT_create()
 mask=np.zeros_like(gray1)
 mask[45:365,80:770]=255
+#sift records the way that brightness varies
 kp1,des1=sift.detectAndCompute(gray1,mask)
 kp2,des2=sift.detectAndCompute(gray2,mask)
 dots=cv2.drawKeypoints(img1,kp1,None,flags=cv2.DRAW_MATCHES_FLAGS_DRAW_RICH_KEYPOINTS)
-cv2.imwrite("key[oints.png",dots)
+cv2.imwrite("keypoints.png",dots)
+#brute force matcher that compares every single descriptor in image 1 and 2 and keeps the ones having smallest euclidean distance between the two.
 matcher=cv2.BFMatcher(cv2.NORM_L2)
+#holds the best match and the second best match
 pairs=matcher.knnMatch(des1,des2,k=2)
 good=[]
 for best,second in pairs:
